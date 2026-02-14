@@ -64,7 +64,7 @@ export default function App() {
          {errors.college && <span className="error">{errors.college}</span>}
 
          <label>Email</label>
-         <input type="email" placeholder="Enter email" name="email" onChange={handleChange}/>
+         <input type="text" placeholder="Enter email" name="email" onChange={handleChange}/>
          {errors.email && <span className="error">{errors.email}</span>}
 
          <label>Password</label>
